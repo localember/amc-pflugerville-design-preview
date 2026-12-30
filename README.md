@@ -8,7 +8,7 @@ This is a new office. There is no live Pflugerville site. Facts are from Lejla H
 - Phone: (512) 738-8917
 - Emails: Pflugerville@anthonychiro.com, Pflugervillesupervisor@anthonychiro.com
 - Hours: Monday, Wednesday & Friday 8:30 AM-6:00 PM; Saturday 9:00 AM-2:00 PM. Tuesday, Thursday and Sunday were not listed and are shown as Closed.
-- Provider: Dr. Michaell Si (spelling as in the email; currently at Round Rock)
+- Provider: Dr. Michael Si (currently at Round Rock)
 - Opening date: January 4, 2027
 - New Patient Special: $59 for initial consultation, chiropractic adjustment, and a choice of a 30-minute medical massage, spinal decompression, or shockwave therapy
 - Services: Chiropractic Care, Medical Massage, Shockwave Therapy, Decompression Therapy
