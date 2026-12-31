@@ -56,6 +56,7 @@
       var lab = nodes[i];
       var input = fieldInput(lab);
       if (!input || input.name === "website") continue;
+      if (input.type === "checkbox" || input.type === "radio") continue;
       var key = KEYS[labelText(lab)] || labelText(lab).replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "");
       if (!key) continue;
       data[key] = (input.value || "").trim();
@@ -114,6 +115,11 @@
     }
   }
 
+  function consentChecked(form, name) {
+    var el = form.querySelector('input[type="checkbox"][name="' + name + '"]');
+    return !!(el && el.checked);
+  }
+
   function hookFor(data) {
     var loc = (data.location || "").trim();
     if (loc && HOOKS[loc]) return { office: loc, url: HOOKS[loc] };
@@ -166,7 +172,10 @@
         page_url: location.href,
         page: location.pathname,
         form_name: btn ? (btn.textContent || "").replace(/\s+/g, " ").trim() : "Website form",
-        dnd: false
+        dnd: false,
+        sms_consent_informational: consentChecked(form, "sms_consent_informational"),
+        sms_consent_marketing: consentChecked(form, "sms_consent_marketing"),
+        sms_consent_promotional: consentChecked(form, "sms_consent_marketing")
       };
       if (String(payload.first_name).toUpperCase() === "TEST" && /do not contact/i.test(payload.last_name)) {
         payload.dnd = true;
